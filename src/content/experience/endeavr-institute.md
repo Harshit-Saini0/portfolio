@@ -4,7 +4,7 @@ role: Autonomous Vehicle Research Intern
 company: ENDEAVR Institute
 location: College Station, TX
 start: "Oct 2025"
-end: "Present"
+end: "Dec 2026"
 sortDate: 2026-09-10
 media:
   - image: ./media/endeavr-sam3-segmentation.jpg
