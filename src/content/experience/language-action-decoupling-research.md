@@ -8,7 +8,7 @@ end: "Aug 2026"
 summary: "Co-authored \"Language–Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies\" with researchers at the University of Toronto and Stevens Institute of Technology; accepted to the NeurIPS 2026 Workshop on Interpreting Agent Behavior (IAB)."
 sortDate: 2026-08-29
 media:
-  - link: /papers/language-action-decoupling.pdf
+  - link: https://arxiv.org/pdf/2611.36778v1
     title: "Language–Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies"
     image: ./media/language-action-decoupling-cover.png
   - link: https://arxiv.org/abs/2611.36778v1

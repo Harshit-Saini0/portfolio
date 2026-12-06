@@ -5,7 +5,7 @@ summary: The website and registration platform for tidalTAMU's flagship hackatho
 date: 2025-08-01
 kind: website
 media:
-  - link: https://tidaltamu.com/hackathon
+  - link: https://tidaltamu.com
     title: TIDAL Hackathon website
     image: ./media/tidal-hack-25-site.jpg
   - link: https://github.com/tidal-tamu/club-website
@@ -14,4 +14,4 @@ media:
 
 I built both the site and registration platform. It served 5,000+ unique visitors.
 
-[Visit the hackathon website](https://tidaltamu.com/hackathon).
+[Visit the hackathon website](https://tidaltamu.com).

@@ -7,7 +7,7 @@ start: "Feb 2025"
 end: "Present"
 sortDate: 2025-02-01
 media:
-  - link: https://tidaltamu.com/hackathon
+  - link: https://tidaltamu.com
     title: TIDAL Hackathon website
     image: ../projects/media/tidal-hack-25-site.jpg
 ---
