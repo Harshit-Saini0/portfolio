@@ -1,4 +1,5 @@
 ---
+slug: strive
 title: Strive
 summary: A full-stack student time management app I built with a team of 10 using React Native, JavaScript, and Firebase.
 date: 2024-09-01

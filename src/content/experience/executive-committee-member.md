@@ -1,4 +1,5 @@
 ---
+slug: executive-committee
 role: Executive Committee Member
 company: Texas A&M Engineering Honors
 location: College Station, TX

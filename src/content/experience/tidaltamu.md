@@ -1,4 +1,5 @@
 ---
+slug: tidaltamu
 role: Head of Marketing and Web Development
 company: tidalTAMU
 location: College Station, TX

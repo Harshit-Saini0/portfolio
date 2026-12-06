@@ -346,7 +346,7 @@ section[id] { scroll-margin-top: 4.5rem; }
   border-top: none;
 }
 .item:first-child { border-top: 1px solid var(--line); }
-.item:hover .item-title { opacity: 0.6; }
+.item-title:hover { opacity: 0.6; }
 
 .item-title { font-size: 1.0625rem; font-weight: 500; transition: opacity 0.15s ease; }
 .item-meta {
@@ -366,7 +366,6 @@ section[id] { scroll-margin-top: 4.5rem; }
 
 /* Non-link items (e.g. experience entries) with a bulleted body. */
 .item-block { cursor: default; }
-.item-block:hover .item-title { opacity: 1; }
 .item-body {
   grid-column: 1 / -1;
   margin: 0.6rem 0 0;
@@ -391,29 +390,9 @@ section[id] { scroll-margin-top: 4.5rem; }
 }
 .item-link:hover { opacity: 0.6; }
 
-/* Project rows: the title link stretches over the whole row, so the row stays
-   one big click target while media links inside it remain clickable. */
-.item-linked { position: relative; }
-.item-linked .item-title { border-bottom: none; }
-/* Underline + arrow mark the title as a link; both strengthen on hover. */
-.item-title-text {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-decoration-color: color-mix(in srgb, var(--fg) 30%, transparent);
-  text-underline-offset: 0.3em;
-  transition: text-decoration-color 0.15s ease;
-}
-.item-arrow {
-  display: inline-block;
-  margin-left: 0.35em;
-  font-size: 0.95em;
-  color: var(--muted);
-  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease;
-}
-.item-linked:hover:not(:has(.media:hover)) .item-title-text { text-decoration-color: var(--fg); }
-.item-linked:hover:not(:has(.media:hover)) .item-arrow { transform: translateX(4px); color: var(--fg); }
-.item-linked .item-title::after { content: ''; position: absolute; inset: 0; }
-.item-linked:hover .item-title { opacity: 1; }
+/* Title links: no underline bar; the text just lightens on hover. */
+.item-title { border-bottom: none; justify-self: start; }
+.item-arrow { margin-left: 0.35em; color: var(--muted); }
 
 /* ── Media panel ────────────────────────────────────────── */
 

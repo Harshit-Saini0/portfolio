@@ -23,13 +23,13 @@ const projects = (await getCollection('projects', ({ data }) => !data.draft)).so
         <div class="items">
           {projects.map((p, i) => (
             <article
-              class:list={['item item-linked', { 'has-media': p.data.media.length > 0 }]}
+              class:list={['item', { 'has-media': p.data.media.length > 0 }]}
               data-reveal
               data-reveal-delay={i * 70}
             >
               <a
                 class="item-title"
-                href={p.data.external ?? `/projects/${p.id}/`}
+                href={p.data.external ?? `/projects/${p.data.slug}/`}
                 rel={p.data.external ? 'noopener' : undefined}
               >
                 <span class="item-title-text">{p.data.title}</span>

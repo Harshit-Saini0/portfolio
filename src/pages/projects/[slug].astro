@@ -6,7 +6,7 @@ import MediaPanel from '../../components/MediaPanel.astro';
 
 export const getStaticPaths = (async () => {
   const projects = await getCollection('projects', ({ data }) => !data.draft && !data.external);
-  return projects.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+  return projects.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
 }) satisfies GetStaticPaths;
 
 const { entry } = Astro.props;

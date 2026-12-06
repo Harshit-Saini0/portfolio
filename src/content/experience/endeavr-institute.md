@@ -1,4 +1,5 @@
 ---
+slug: endeavr
 role: Autonomous Vehicle Research Intern
 company: ENDEAVR Institute
 location: College Station, TX

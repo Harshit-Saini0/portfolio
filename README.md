@@ -11,7 +11,7 @@ The home page has an introduction, links to each section, and contact details. A
 ```
 /               hero + section overviews + contact
 /about/         the full about page
-/experience/    roles, in order  →  each with a bulleted body
+/experience/    roles, in order  →  each links to /experiences/<slug>/
 /projects/      project list     →  /projects/<slug>/
 ```
 
@@ -73,7 +73,7 @@ media:
   - link: https://github.com/you/repo # a link card
     title: Source code                # optional; defaults to the page's title
     image: ./media/repo-shot.jpg      # optional; defaults to the page's og:image
-  - link: https://openreview.net/…
+  - link: https://arxiv.org/abs/…
     preview: false                    # optional; text only, no picture
 ```
 

@@ -1,4 +1,5 @@
 ---
+slug: vest
 title: "VEST: Canine Health Monitor"
 summary: A noninvasive vest that continuously tracks dogs' vital signs to help detect health issues early.
 date: 2026-01-01

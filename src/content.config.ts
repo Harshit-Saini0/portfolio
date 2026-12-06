@@ -29,6 +29,8 @@ const media = (image: SchemaContext['image']) =>
 const projects = defineCollection({
   loader: glob({ base: './src/content/projects', pattern: '**/*.md' }),
   schema: ({ image }) => z.object({
+    // Short URL name: the detail page lives at /projects/<slug>/.
+    slug: z.string(),
     title: z.string(),
     summary: z.string(),
     date: z.coerce.date(),
@@ -44,6 +46,8 @@ const projects = defineCollection({
 const experience = defineCollection({
   loader: glob({ base: './src/content/experience', pattern: '**/*.md' }),
   schema: ({ image }) => z.object({
+    // Short URL name: the detail page lives at /experiences/<slug>/.
+    slug: z.string(),
     role: z.string(),
     company: z.string(),
     location: z.string().optional(),

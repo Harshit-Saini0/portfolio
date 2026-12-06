@@ -1,4 +1,5 @@
 ---
+slug: home-robot
 title: "Home Robot: Thermostat Manager"
 summary: A Raspberry Pi robot that measures room temperatures and uses utility and weather data to optimize HVAC scheduling.
 date: 2025-06-01

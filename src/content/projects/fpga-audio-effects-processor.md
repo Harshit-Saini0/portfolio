@@ -1,4 +1,5 @@
 ---
+slug: fpga-audio
 title: FPGA Audio Effects Processor
 summary: An Artix-7 FPGA audio-effects processor I'm building for 48 kHz, 24-bit audio, with delay presets and fixed-point filtering.
 date: 2026-09-01

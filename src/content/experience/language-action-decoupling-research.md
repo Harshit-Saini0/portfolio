@@ -1,4 +1,5 @@
 ---
+slug: language-action-decoupling
 role: Research Co-Author
 company: NeurIPS 2026 Workshop (IAB)
 location: Remote
@@ -10,8 +11,8 @@ media:
   - link: /papers/language-action-decoupling.pdf
     title: "Language–Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies"
     image: ./media/language-action-decoupling-cover.png
-  - link: https://openreview.net/forum?id=z2uKDlMh5j
-    title: Workshop paper page on OpenReview
+  - link: https://arxiv.org/abs/2611.36778v1
+    title: Paper on arXiv
     preview: false
 ---
 

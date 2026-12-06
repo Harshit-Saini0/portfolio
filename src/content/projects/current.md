@@ -1,4 +1,5 @@
 ---
+slug: p2p-crypto-exchange
 title: Peer-to-Peer Crypto Exchange Platform
 summary: An HTML-based platform for exchanging currency directly using cryptocurrencies, built for PolyHack 2023.
 date: 2023-06-01

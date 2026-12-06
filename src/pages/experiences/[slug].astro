@@ -1,0 +1,40 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import MediaPanel from '../../components/MediaPanel.astro';
+
+export const getStaticPaths = (async () => {
+  const roles = await getCollection('experience', ({ data }) => !data.draft);
+  return roles.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+}) satisfies GetStaticPaths;
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const r = entry.data;
+---
+
+<Base title={`${r.role} · ${r.company}`} description={r.summary}>
+  <article class="section wrap">
+    <a class="back" href="/experience/">← Experience</a>
+    <h1 data-reveal>{r.role}</h1>
+    <p class="item-meta" style="display:block;margin-top:0.75rem" data-reveal>
+      {r.company} · {r.start} – {r.end ?? 'Present'}
+      {r.location && ` · ${r.location}`}
+    </p>
+    <div class:list={['detail', { 'has-media': r.media.length > 0 }]}>
+      <div class="detail-text">
+        {r.summary && <p class="muted" data-reveal>{r.summary}</p>}
+        <div class="prose" data-reveal><Content /></div>
+        {
+          r.link && (
+            <a class="item-link" href={r.link} target="_blank" rel="noopener">
+              {r.linkLabel ?? 'View'} →
+            </a>
+          )
+        }
+      </div>
+      <div class="detail-media" data-reveal><MediaPanel media={r.media} /></div>
+    </div>
+  </article>
+</Base>

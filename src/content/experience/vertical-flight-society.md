@@ -1,4 +1,5 @@
 ---
+slug: vfs
 role: Flight Software and Embedded Systems Engineer
 company: Texas A&M Vertical Flight Design Team
 location: College Station, TX
